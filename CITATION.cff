@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "Si utilizas este software o metodología en tu investigación o trabajo profesional, por favor cítalo como se indica a continuación."
+title: "Visual Analytics para Diagnóstico de Sistemas Industriales: Detección de Anomalías con Deep Learning y XAI"
+authors:
+  - family-names: "Tirado López"
+    given-names: "Matías"
+repository-code: "https://github.com/zMatuiti/visual-analytics-industrial"
+date-released: 2026-03-18
+version: "1.0.0"
+keywords:
+  - "visual-analytics"
+  - "deep-learning"
+  - "anomaly-detection"
+  - "explainable-ai"
+  - "autoencoder"
+  - "gramian-angular-field"
+  - "shap"
+  - "lime"
+  - "industrial-diagnostics"
